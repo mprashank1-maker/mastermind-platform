@@ -1,0 +1,39 @@
+{
+  "name": "Your Name",
+  "headline": "Software Engineering Student",
+  "location": "India",
+  "skills": [
+    {
+      "name": "Python",
+      "unlocked": false,
+      "evidence": ""
+    },
+    {
+      "name": "Java",
+      "unlocked": false,
+      "evidence": ""
+    },
+    {
+      "name": "Git and GitHub",
+      "unlocked": false,
+      "evidence": ""
+    },
+    {
+      "name": "Linux",
+      "unlocked": false,
+      "evidence": ""
+    },
+    {
+      "name": "SQL",
+      "unlocked": false,
+      "evidence": ""
+    },
+    {
+      "name": "Cloud",
+      "unlocked": false,
+      "evidence": ""
+    }
+  ],
+  "projects": [],
+  "certificates": []
+}
